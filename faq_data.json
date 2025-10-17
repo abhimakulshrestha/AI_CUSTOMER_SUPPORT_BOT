@@ -1,0 +1,64 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "How do I reset my password?",
+      "answer": "To reset your password, go to the login page and click 'Forgot Password'. Enter your email address and follow the instructions sent to your email.",
+      "keywords": ["password", "reset", "forgot", "login", "email"]
+    },
+    {
+      "id": 2,
+      "question": "What are your business hours?",
+      "answer": "Our customer support is available Monday through Friday from 9 AM to 6 PM EST. We also provide 24/7 emergency support for critical issues.",
+      "keywords": ["hours", "business", "support", "time", "emergency", "24/7"]
+    },
+    {
+      "id": 3,
+      "question": "How can I contact customer support?",
+      "answer": "You can contact us through our live chat, email at support@company.com, or by calling 1-800-SUPPORT. Live chat is available 24/7.",
+      "keywords": ["contact", "support", "chat", "email", "phone", "call"]
+    },
+    {
+      "id": 4,
+      "question": "How do I cancel my subscription?",
+      "answer": "To cancel your subscription, log into your account, go to 'Account Settings', then 'Subscription', and click 'Cancel Subscription'. You can also contact support for assistance.",
+      "keywords": ["cancel", "subscription", "account", "settings", "billing"]
+    },
+    {
+      "id": 5,
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and bank transfers. All payments are processed securely.",
+      "keywords": ["payment", "credit card", "paypal", "bank transfer", "visa", "mastercard"]
+    },
+    {
+      "id": 6,
+      "question": "How do I update my billing information?",
+      "answer": "To update your billing information, log into your account, go to 'Account Settings', then 'Billing Information', and make your changes. Don't forget to save your updates.",
+      "keywords": ["billing", "update", "payment", "account", "settings", "information"]
+    },
+    {
+      "id": 7,
+      "question": "What is your refund policy?",
+      "answer": "We offer a 30-day money-back guarantee for all subscriptions. Refunds are processed within 5-7 business days. Contact support to initiate a refund.",
+      "keywords": ["refund", "money back", "guarantee", "30 day", "policy"]
+    },
+    {
+      "id": 8,
+      "question": "How do I download my invoice?",
+      "answer": "To download your invoice, log into your account, go to 'Billing History', find the invoice you need, and click 'Download PDF'.",
+      "keywords": ["invoice", "download", "billing", "history", "pdf", "receipt"]
+    },
+    {
+      "id": 9,
+      "question": "Is my data secure?",
+      "answer": "Yes, we use industry-standard encryption and security measures to protect your data. We are SOC 2 compliant and follow GDPR guidelines.",
+      "keywords": ["security", "data", "encryption", "secure", "privacy", "gdpr", "soc2"]
+    },
+    {
+      "id": 10,
+      "question": "How do I change my email address?",
+      "answer": "To change your email address, go to 'Account Settings', then 'Profile Information', update your email, and verify the new address through the confirmation email.",
+      "keywords": ["email", "change", "update", "profile", "account", "settings", "verify"]
+    }
+  ]
+}
